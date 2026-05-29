@@ -1,0 +1,705 @@
+fecha,banco,rango_monto,tasa_promedio_ponderado,n_creditos
+2023-09-01,Bancamía S.A.,Hasta 1 SMLMV,49.619375,16
+2023-09-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,51.210357142857134,28
+2023-09-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,50.56407407407408,27
+2023-09-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,46.09,6
+2023-09-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,50.64214285714286,14
+2023-09-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,50.18333333333333,6
+2023-09-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,52.46193103448276,290
+2023-09-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.46735124760077,521
+2023-09-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.45828193832599,227
+2023-09-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.455090909090906,110
+2023-09-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.457567567567565,185
+2023-09-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.455714285714286,14
+2023-09-01,Banco W S.A.,Hasta 1 SMLMV,52.5,245
+2023-09-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.5,316
+2023-09-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.5,199
+2023-09-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.5,114
+2023-09-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.5,65
+2023-09-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.5,39
+2023-09-01,Mibanco S.A.,Hasta 1 SMLMV,52.27739583333333,96
+2023-09-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.25666666666666,150
+2023-09-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.25037735849057,53
+2023-09-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.57726114649682,157
+2023-09-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.59,66
+2023-09-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.59,143
+2023-10-01,Bancamía S.A.,Hasta 1 SMLMV,51.72542955326461,291
+2023-10-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,51.459253012048194,830
+2023-10-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,50.956128093158654,687
+2023-10-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,50.634921875,256
+2023-10-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,49.993804878048785,410
+2023-10-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,49.170432432432435,185
+2023-10-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,52.46647181628392,958
+2023-10-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.46769881556684,1773
+2023-10-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.462343149807936,781
+2023-10-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.45307692307692,390
+2023-10-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.45913043478261,552
+2023-10-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.395,48
+2023-10-01,Banco W S.A.,Hasta 1 SMLMV,52.5,886
+2023-10-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.5,1113
+2023-10-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.5,753
+2023-10-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.5,379
+2023-10-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.5,259
+2023-10-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.5,197
+2023-10-01,Mibanco S.A.,Hasta 1 SMLMV,52.23768518518519,216
+2023-10-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.291295774647885,355
+2023-10-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.20038961038961,77
+2023-10-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.59,349
+2023-10-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.59,175
+2023-10-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.59,287
+2023-11-01,Bancamía S.A.,Hasta 1 SMLMV,51.33516746411483,209
+2023-11-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,51.16214395099541,653
+2023-11-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,50.68187817258883,591
+2023-11-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,50.253271028037375,214
+2023-11-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,49.699554317548746,359
+2023-11-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,49.38866995073892,203
+2023-11-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,52.4688156424581,895
+2023-11-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.46487082545684,1587
+2023-11-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.46,696
+2023-11-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.44872093023256,344
+2023-11-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.45796992481203,532
+2023-11-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.412857142857135,56
+2023-11-01,Banco W S.A.,Hasta 1 SMLMV,52.5,745
+2023-11-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.5,883
+2023-11-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.5,597
+2023-11-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.5,355
+2023-11-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.5,249
+2023-11-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.5,180
+2023-11-01,Mibanco S.A.,Hasta 1 SMLMV,52.42870967741936,62
+2023-11-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.40395348837209,86
+2023-11-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.24217391304348,23
+2023-11-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.56959183673469,98
+2023-11-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.59,40
+2023-11-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.59,95
+2023-12-01,Bancamía S.A.,Hasta 1 SMLMV,51.25519736842105,152
+2023-12-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,50.763509803921565,510
+2023-12-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,50.63787109375,512
+2023-12-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,49.82107344632768,177
+2023-12-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,49.771630094043886,319
+2023-12-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,48.53617021276596,188
+2023-12-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,52.15492289442467,1686
+2023-12-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.24454912516824,2972
+2023-12-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.20798561151079,1529
+2023-12-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.10822742474916,897
+2023-12-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.26842001962709,1019
+2023-12-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,51.922682926829275,205
+2023-12-01,Banco W S.A.,Hasta 1 SMLMV,52.5,814
+2023-12-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.5,1084
+2023-12-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,52.5,716
+2023-12-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.5,371
+2023-12-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.5,256
+2023-12-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.5,193
+2023-12-01,Mibanco S.A.,Hasta 1 SMLMV,52.59,2
+2023-12-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,52.34125,8
+2023-12-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,50.59,1
+2023-12-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,52.59,11
+2023-12-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,52.59,5
+2023-12-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.59,2
+2024-01-01,Bancamía S.A.,Hasta 1 SMLMV,56.165406698564595,209
+2024-01-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,55.67508510638297,470
+2024-01-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,55.317699316628705,439
+2024-01-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,53.84878378378377,148
+2024-01-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,53.299056603773586,318
+2024-01-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,51.354929577464794,142
+2024-01-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,55.60642210144928,1104
+2024-01-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,55.62628318584071,1808
+2024-01-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,55.65072376357057,829
+2024-01-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,55.911144164759726,874
+2024-01-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,54.67861386138613,101
+2024-01-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,54.61830769230769,65
+2024-01-01,Banco W S.A.,Hasta 1 SMLMV,59.712171052631575,912
+2024-01-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,59.824482448244815,1111
+2024-01-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,59.71398305084745,472
+2024-01-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,59.48571428571429,175
+2024-01-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,59.65714285714286,175
+2024-01-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,59.73837209302326,86
+2024-01-01,Mibanco S.A.,Hasta 1 SMLMV,63.882,135
+2024-01-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,63.91205128205128,195
+2024-01-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.28652173913044,138
+2024-01-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.26453551912569,183
+2024-01-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.35321428571429,112
+2024-01-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.25606060606061,33
+2024-02-01,Bancamía S.A.,Hasta 1 SMLMV,61.304813084112155,214
+2024-02-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,59.65204545454546,484
+2024-02-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,58.34648101265823,395
+2024-02-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,56.394968944099375,161
+2024-02-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,56.41884984025559,313
+2024-02-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,52.9837962962963,108
+2024-02-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,59.65702685821362,1601
+2024-02-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,59.65095749440716,2235
+2024-02-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,59.61866141732283,1016
+2024-02-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,59.649867046533714,1053
+2024-02-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,59.49691729323308,133
+2024-02-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,58.93064516129032,62
+2024-02-01,Banco W S.A.,Hasta 1 SMLMV,63.34947510094213,1486
+2024-02-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,63.68330322580645,1550
+2024-02-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,63.96306086956522,575
+2024-02-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,63.990721649484534,194
+2024-02-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.77056737588653,282
+2024-02-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,63.7963963963964,111
+2024-02-01,Mibanco S.A.,Hasta 1 SMLMV,63.46055555555556,72
+2024-02-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,63.42060606060606,66
+2024-02-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,63.49256097560976,82
+2024-02-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,63.2948,50
+2024-02-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.320317460317455,63
+2024-02-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.38090909090909,11
+2024-03-01,Bancamía S.A.,Hasta 1 SMLMV,62.61622641509434,106
+2024-03-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,61.8509842519685,254
+2024-03-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,60.02880184331797,217
+2024-03-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,58.42747826086957,115
+2024-03-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,59.01,312
+2024-03-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,57.52136363636364,88
+2024-03-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,62.733665671641795,1675
+2024-03-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,62.81152217339193,2503
+2024-03-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,62.81464737793852,1106
+2024-03-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,62.73919933277731,1199
+2024-03-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,62.6265306122449,147
+2024-03-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,62.397222222222226,72
+2024-03-01,Banco W S.A.,Hasta 1 SMLMV,64.9,1644
+2024-03-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.9,1575
+2024-03-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,699
+2024-03-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,246
+2024-03-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,282
+2024-03-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,127
+2024-03-01,Mibanco S.A.,Hasta 1 SMLMV,72.0,3
+2024-03-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,69.87555555555556,9
+2024-03-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.11571428571429,7
+2024-03-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.125,4
+2024-03-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.93,2
+2024-03-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.965,4
+2024-04-01,Bancamía S.A.,Hasta 1 SMLMV,51.23333333333333,3
+2024-04-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,40.0875,8
+2024-04-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,46.43636363636364,11
+2024-04-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,58.37058823529412,17
+2024-04-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,59.71059602649007,453
+2024-04-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,57.55,80
+2024-04-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,63.799928673323826,1402
+2024-04-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,63.80158023483366,2044
+2024-04-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,63.801439645625685,903
+2024-04-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,63.78936946902655,904
+2024-04-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.684090909090905,88
+2024-04-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,63.67551020408163,49
+2024-04-01,Banco W S.A.,Hasta 1 SMLMV,64.9,1045
+2024-04-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.9,1267
+2024-04-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,511
+2024-04-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,181
+2024-04-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,231
+2024-04-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,83
+2024-04-01,Mibanco S.A.,Hasta 1 SMLMV,63.25,8
+2024-04-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,69.484,10
+2024-04-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,62.757777777777775,9
+2024-04-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,61.47333333333333,6
+2024-04-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.165,4
+2024-04-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,62.88666666666666,3
+2024-05-01,Bancamía S.A.,Hasta 1 SMLMV,60.15,1
+2024-05-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,49.09583333333333,12
+2024-05-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,55.516666666666666,3
+2024-05-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,58.4,9
+2024-05-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,61.61304347826087,483
+2024-05-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,56.88630952380952,84
+2024-05-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.51741935483871,1674
+2024-05-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.50973706176961,2396
+2024-05-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.48429232192414,1081
+2024-05-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.50275618374559,1132
+2024-05-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.32966101694915,118
+2024-05-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.43283582089552,67
+2024-05-01,Banco W S.A.,Hasta 1 SMLMV,64.9,1439
+2024-05-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.9,1424
+2024-05-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,668
+2024-05-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,251
+2024-05-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,288
+2024-05-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,131
+2024-05-01,Mibanco S.A.,Hasta 1 SMLMV,71.625,4
+2024-05-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,71.8125,8
+2024-05-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,69.5,4
+2024-05-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.5,2
+2024-05-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.33333333333333,3
+2024-06-01,Bancamía S.A.,Hasta 1 SMLMV,36.2,2
+2024-06-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,46.9,5
+2024-06-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,62.15,1
+2024-06-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,56.916666666666664,6
+2024-06-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.11283636363636,550
+2024-06-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,61.24247311827957,93
+2024-06-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.74243243243244,1184
+2024-06-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.7472463768116,1725
+2024-06-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.7379217273954,741
+2024-06-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74430160692212,809
+2024-06-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.6448275862069,87
+2024-06-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.65416666666667,48
+2024-06-01,Banco W S.A.,Hasta 1 SMLMV,64.9,964
+2024-06-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.9,961
+2024-06-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,416
+2024-06-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,174
+2024-06-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,179
+2024-06-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,66
+2024-06-01,Mibanco S.A.,Hasta 1 SMLMV,72.5,1
+2024-06-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.5,4
+2024-06-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.28571428571429,7
+2024-06-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.0,1
+2024-06-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,1
+2024-06-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,1
+2024-07-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,41.07857142857143,14
+2024-07-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,49.78333333333333,12
+2024-07-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.93846153846154,13
+2024-07-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.55518821603928,611
+2024-07-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,61.69952380952381,105
+2024-07-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.7504537037037,1080
+2024-07-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75325270528326,1571
+2024-07-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.736875,736
+2024-07-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.73987063389391,773
+2024-07-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.57956989247312,93
+2024-07-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.64883720930233,43
+2024-07-01,Banco W S.A.,Hasta 1 SMLMV,83.01507722007722,1036
+2024-07-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,65.34223684210527,760
+2024-07-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,396
+2024-07-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,139
+2024-07-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,191
+2024-07-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,70
+2024-07-01,Mibanco S.A.,Hasta 1 SMLMV,73.0,1
+2024-07-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,73.0,7
+2024-07-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.5,7
+2024-07-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,66.16666666666666,3
+2024-07-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,4
+2024-07-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,2
+2024-08-01,Bancamía S.A.,Hasta 1 SMLMV,44.4,1
+2024-08-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,60.62375,8
+2024-08-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,59.19571428571429,7
+2024-08-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,60.83333333333333,6
+2024-08-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.10689790575916,764
+2024-08-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,61.43175182481752,137
+2024-08-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75726609157266,1507
+2024-08-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75406028368793,2256
+2024-08-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.7304865938431,1007
+2024-08-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74193129062209,1077
+2024-08-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.64496124031008,129
+2024-08-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.72682926829268,82
+2024-08-01,Banco W S.A.,Hasta 1 SMLMV,86.47682559598495,1594
+2024-08-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,65.55369485294118,1088
+2024-08-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.9,600
+2024-08-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.9,229
+2024-08-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.9,309
+2024-08-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.9,108
+2024-08-01,Mibanco S.A.,Hasta 1 SMLMV,73.0,1
+2024-08-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.65625,16
+2024-08-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.0,13
+2024-08-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.1875,8
+2024-08-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,3
+2024-08-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,1
+2024-09-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,61.75,2
+2024-09-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,46.75,2
+2024-09-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,63.62857142857143,7
+2024-09-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,62.522865090403336,719
+2024-09-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,61.5984496124031,129
+2024-09-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.74824049513705,1131
+2024-09-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.72669800235018,1702
+2024-09-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74570707070707,792
+2024-09-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74540757749713,871
+2024-09-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.65294117647058,85
+2024-09-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.72708333333333,48
+2024-09-01,Banco W S.A.,Hasta 1 SMLMV,86.56001514004542,1321
+2024-09-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,66.52783930510314,921
+2024-09-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.86456692913386,508
+2024-09-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.84300518134715,193
+2024-09-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.85238095238095,231
+2024-09-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.87196261682243,107
+2024-09-01,Mibanco S.A.,Hasta 1 SMLMV,73.0,2
+2024-09-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.625,4
+2024-09-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.54545454545455,11
+2024-09-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,67.31818181818181,11
+2024-09-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.0,5
+2024-09-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,59.0,1
+2024-10-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,57.75,4
+2024-10-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,42.0,1
+2024-10-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,57.666666666666664,3
+2024-10-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,62.36411856474258,641
+2024-10-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,60.70076335877863,131
+2024-10-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75683802133851,1031
+2024-10-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75089663760897,1606
+2024-10-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.73649263721553,747
+2024-10-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74969194312796,844
+2024-10-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.63838383838385,99
+2024-10-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.70384615384616,52
+2024-10-01,Banco W S.A.,Hasta 1 SMLMV,87.09021739130434,1242
+2024-10-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,66.33826829268293,820
+2024-10-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.9,475
+2024-10-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.9,171
+2024-10-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.9,249
+2024-10-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.9,93
+2024-10-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.0,10
+2024-10-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.0,3
+2024-10-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.07142857142857,7
+2024-10-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.96428571428571,14
+2024-10-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,3
+2024-11-01,Bancamía S.A.,Hasta 1 SMLMV,44.4,1
+2024-11-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,53.125,2
+2024-11-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,49.5,2
+2024-11-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,61.75,4
+2024-11-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.8833174904943,1052
+2024-11-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,61.71907216494845,194
+2024-11-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75294117647059,1275
+2024-11-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75894491129785,2142
+2024-11-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.69872384937239,956
+2024-11-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74861682242991,1070
+2024-11-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.63474576271186,118
+2024-11-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.73661971830985,71
+2024-11-01,Banco W S.A.,Hasta 1 SMLMV,87.10207111665628,1603
+2024-11-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,66.71198979591837,1176
+2024-11-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.9,705
+2024-11-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.9,260
+2024-11-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.85725433526012,346
+2024-11-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.9,150
+2024-11-01,Mibanco S.A.,Hasta 1 SMLMV,74.25,4
+2024-11-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.36583333333333,24
+2024-11-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,74.3,10
+2024-11-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.2,10
+2024-11-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,74.7,11
+2024-11-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,71.57777777777778,9
+2024-12-01,Bancamía S.A.,Hasta 1 SMLMV,67.0,1
+2024-12-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,63.875,6
+2024-12-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.975,2
+2024-12-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.475,2
+2024-12-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.53301104972376,724
+2024-12-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,63.080416666666665,120
+2024-12-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75321468298108,899
+2024-12-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.7577463768116,1380
+2024-12-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74537974683544,632
+2024-12-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74198601398602,715
+2024-12-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.6108108108108,74
+2024-12-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.71379310344828,58
+2024-12-01,Banco W S.A.,Hasta 1 SMLMV,88.20189756507136,1191
+2024-12-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,67.23275299238303,919
+2024-12-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.9,495
+2024-12-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.9,176
+2024-12-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.9,247
+2024-12-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.9,93
+2024-12-01,Mibanco S.A.,Hasta 1 SMLMV,77.0,7
+2024-12-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.83333333333333,24
+2024-12-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,75.41666666666666,12
+2024-12-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,73.15714285714284,14
+2024-12-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,72.76,5
+2024-12-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.68571428571428,7
+2025-01-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,62.86666666666667,6
+2025-01-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,66.7,5
+2025-01-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,67.91858472998138,537
+2025-01-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.17439024390244,82
+2025-01-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75998462720985,1301
+2025-01-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75653771760155,2068
+2025-01-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74829501915708,1044
+2025-01-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74571773220748,829
+2025-01-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.67341772151899,79
+2025-01-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.46936842105264,95
+2025-01-01,Banco W S.A.,Hasta 1 SMLMV,88.25445062586927,1438
+2025-01-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,66.6024236983842,1114
+2025-01-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.9,485
+2025-01-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.9,322
+2025-01-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.9,253
+2025-01-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.9,57
+2025-01-01,Mibanco S.A.,Hasta 1 SMLMV,75.80771186440678,590
+2025-01-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.70432510885341,689
+2025-01-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,73.78346153846154,442
+2025-01-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,71.99246031746031,252
+2025-01-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,71.53801587301587,126
+2025-01-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,71.10422764227641,123
+2025-02-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,65.15,5
+2025-02-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.13333333333333,3
+2025-02-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,60.575,2
+2025-02-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.79233278955954,613
+2025-02-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.53663366336633,101
+2025-02-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.76305722891567,1328
+2025-02-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.7582891566265,2075
+2025-02-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74407732864674,1138
+2025-02-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.73845898004434,902
+2025-02-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.71666666666667,78
+2025-02-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.29903846153846,104
+2025-02-01,Banco W S.A.,Hasta 1 SMLMV,88.63,1394
+2025-02-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,66.64600366636114,1091
+2025-02-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.9,489
+2025-02-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.9,277
+2025-02-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.9,229
+2025-02-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.9,52
+2025-02-01,Mibanco S.A.,Hasta 1 SMLMV,76.0,25
+2025-02-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,76.27777777777777,18
+2025-02-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,74.01923076923077,26
+2025-02-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.88181818181818,11
+2025-02-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.05,10
+2025-02-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,73.2375,8
+2025-03-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.95,7
+2025-03-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,66.53333333333333,3
+2025-03-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.95,1
+2025-03-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.14159132007232,553
+2025-03-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.69367088607595,79
+2025-03-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.74673383711168,1191
+2025-03-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75335832886984,1867
+2025-03-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.73564668769716,951
+2025-03-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74205128205128,819
+2025-03-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.62203389830509,59
+2025-03-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.59850746268657,67
+2025-03-01,Banco W S.A.,Hasta 1 SMLMV,88.53144664031619,1265
+2025-03-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,67.82722722722723,999
+2025-03-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,66.9,479
+2025-03-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,66.9,267
+2025-03-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.9,224
+2025-03-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.9,36
+2025-03-01,Mibanco S.A.,Hasta 1 SMLMV,76.83333333333333,6
+2025-03-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,77.0,12
+2025-03-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.875,8
+2025-03-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,74.9,3
+2025-03-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.85,2
+2025-03-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,74.7,1
+2025-04-01,Bancamía S.A.,Hasta 1 SMLMV,46.2,1
+2025-04-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.64,5
+2025-04-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.1,4
+2025-04-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.05,5
+2025-04-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.86582089552239,603
+2025-04-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,67.36827956989247,93
+2025-04-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.72269108280256,1256
+2025-04-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.73158958001063,1881
+2025-04-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.72800411522634,972
+2025-04-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.7380764163373,759
+2025-04-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.675,72
+2025-04-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.58571428571429,91
+2025-04-01,Banco W S.A.,Hasta 1 SMLMV,88.83942259414228,1195
+2025-04-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,71.94849514563107,824
+2025-04-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.74875846501129,443
+2025-04-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.76854460093897,213
+2025-04-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.95031446540881,159
+2025-04-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.9,23
+2025-04-01,Mibanco S.A.,Hasta 1 SMLMV,76.25,4
+2025-04-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,74.3888888888889,9
+2025-04-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,74.25,6
+2025-04-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,67.6,4
+2025-04-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,1
+2025-04-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,74.7,1
+2025-05-01,Bancamía S.A.,Hasta 1 SMLMV,46.2,1
+2025-05-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,67.59166666666667,6
+2025-05-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,63.5875,4
+2025-05-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.38333333333333,3
+2025-05-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.46179829890644,823
+2025-05-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.01732026143792,153
+2025-05-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.74068459657701,1636
+2025-05-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.74243605359318,2463
+2025-05-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.72799370574351,1271
+2025-05-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.72956947162426,1022
+2025-05-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.63854166666667,96
+2025-05-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.555,100
+2025-05-01,Banco W S.A.,Hasta 1 SMLMV,88.8188123620309,2265
+2025-05-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.66338083927157,1263
+2025-05-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.94243421052632,608
+2025-05-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.94341317365269,334
+2025-05-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.9411320754717,265
+2025-05-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.94375,32
+2025-05-01,Mibanco S.A.,Hasta 1 SMLMV,69.5,6
+2025-05-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,73.33333333333333,6
+2025-05-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.7,10
+2025-05-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.72,9
+2025-05-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.3575,4
+2025-05-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,71.46666666666667,3
+2025-06-01,Bancamía S.A.,Hasta 1 SMLMV,46.2,1
+2025-06-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,53.80000000000001,2
+2025-06-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.46666666666667,3
+2025-06-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,67.91561403508771,627
+2025-06-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.21342592592593,108
+2025-06-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75711835334477,1166
+2025-06-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75867287543656,1718
+2025-06-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.7383511777302,934
+2025-06-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.75708712613783,769
+2025-06-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.65245901639344,61
+2025-06-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.59012345679012,81
+2025-06-01,Banco W S.A.,Hasta 1 SMLMV,88.66042883778744,1609
+2025-06-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.76859688195991,898
+2025-06-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.95,425
+2025-06-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.95,275
+2025-06-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.95,185
+2025-06-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.95,19
+2025-06-01,Mibanco S.A.,Hasta 1 SMLMV,71.7125,8
+2025-06-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.91217391304349,23
+2025-06-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,70.95454545454545,22
+2025-06-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.46586206896552,29
+2025-06-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.658125,16
+2025-06-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,67.28166666666667,6
+2025-07-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,62.8,1
+2025-07-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,67.875,2
+2025-07-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,69.87476323119776,359
+2025-07-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.65972540045767,437
+2025-07-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,68.60148148148149,108
+2025-07-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75035256410256,1248
+2025-07-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75932002158662,1853
+2025-07-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74729787234043,940
+2025-07-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74481806775408,797
+2025-07-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.6445945945946,74
+2025-07-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.5710843373494,83
+2025-07-01,Banco W S.A.,Hasta 1 SMLMV,89.1607755324959,1831
+2025-07-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,72.57698429319372,955
+2025-07-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.95,439
+2025-07-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.95,267
+2025-07-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,66.95,193
+2025-07-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,66.95,32
+2025-07-01,Mibanco S.A.,Hasta 1 SMLMV,71.45454545454545,11
+2025-07-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,71.91355932203389,59
+2025-07-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,70.32727272727273,55
+2025-07-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,70.17928571428571,56
+2025-07-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.36875,16
+2025-07-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,72.36,5
+2025-08-01,Bancamía S.A.,Hasta 1 SMLMV,45.3,2
+2025-08-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,67.975,6
+2025-08-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,61.6,2
+2025-08-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,70.31103614457831,830
+2025-08-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.79118314424635,617
+2025-08-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,67.43311224489796,196
+2025-08-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75145811789038,1934
+2025-08-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75605164670658,2672
+2025-08-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74743666169896,1342
+2025-08-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.7447472150814,1167
+2025-08-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.70957446808511,94
+2025-08-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.63057851239668,121
+2025-08-01,Banco W S.A.,Hasta 1 SMLMV,88.9876923076923,1053
+2025-08-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,74.71571658615136,1242
+2025-08-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,71.49758735440932,601
+2025-08-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,71.38128571428571,350
+2025-08-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.49713261648746,279
+2025-08-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.39,40
+2025-08-01,Mibanco S.A.,Hasta 1 SMLMV,73.0,17
+2025-08-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,71.80431818181818,44
+2025-08-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,70.14754385964912,57
+2025-08-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,68.68604651162791,43
+2025-08-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.86969696969697,33
+2025-08-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,68.62818181818182,22
+2025-09-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,69.5625,4
+2025-09-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.68,5
+2025-09-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,70.81611940298507,670
+2025-09-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.50539130434784,460
+2025-09-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,67.02302631578947,152
+2025-09-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.76192857142857,1680
+2025-09-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.7632183908046,2523
+2025-09-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.75750949126804,1317
+2025-09-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.75737211634905,997
+2025-09-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.67623762376238,101
+2025-09-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.73939393939393,66
+2025-09-01,Banco W S.A.,Hasta 1 SMLMV,89.237,760
+2025-09-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.17399624765478,1066
+2025-09-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,484
+2025-09-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.0,275
+2025-09-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,212
+2025-09-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,32
+2025-09-01,Mibanco S.A.,Hasta 1 SMLMV,73.125,8
+2025-09-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,69.5997619047619,42
+2025-09-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,69.17756756756756,37
+2025-09-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.85555555555555,18
+2025-09-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,67.62454545454545,22
+2025-09-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,71.59,10
+2025-10-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,68.20714285714286,7
+2025-10-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,70.45,1
+2025-10-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,70.1535305528613,1031
+2025-10-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,69.37225669957687,709
+2025-10-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,67.51983122362869,237
+2025-10-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.76046511627906,2150
+2025-10-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.7599014130792,3043
+2025-10-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74835208471211,1511
+2025-10-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74779605263157,1216
+2025-10-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.6544776119403,134
+2025-10-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.75833333333333,144
+2025-10-01,Banco W S.A.,Hasta 1 SMLMV,89.01767955801105,1086
+2025-10-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.3374179983179,1189
+2025-10-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,560
+2025-10-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.0,366
+2025-10-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,271
+2025-10-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,37
+2025-10-01,Mibanco S.A.,Hasta 1 SMLMV,67.804375,16
+2025-10-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.1923076923077,26
+2025-10-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,66.83708333333333,24
+2025-10-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,66.88818181818182,11
+2025-10-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,68.08333333333333,18
+2025-10-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.35,14
+2025-11-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,73.93333333333332,3
+2025-11-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,73.93333333333332,3
+2025-11-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,71.75176814988289,854
+2025-11-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,71.38972324723247,542
+2025-11-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.9994623655914,186
+2025-11-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.7510159651669,1378
+2025-11-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.76042332613392,2315
+2025-11-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.74877768662839,1219
+2025-11-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.75792833146697,893
+2025-11-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.68265306122449,98
+2025-11-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.32156862745097,102
+2025-11-01,Banco W S.A.,Hasta 1 SMLMV,88.29,623
+2025-11-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.32882474226803,970
+2025-11-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,510
+2025-11-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.0,321
+2025-11-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,224
+2025-11-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,27
+2025-11-01,Mibanco S.A.,Hasta 1 SMLMV,75.14,5
+2025-11-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.48333333333333,18
+2025-11-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,66.34411764705881,17
+2025-11-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,66.74615384615385,13
+2025-11-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.53125,16
+2025-11-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,62.96666666666666,9
+2025-12-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,57.8,4
+2025-12-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,59.55,3
+2025-12-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,70.99777777777777,756
+2025-12-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,71.01903153153152,444
+2025-12-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.32987421383648,159
+2025-12-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.75098765432098,1458
+2025-12-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.76211880261927,2138
+2025-12-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.75461467038069,1077
+2025-12-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74756554307116,801
+2025-12-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.6445945945946,74
+2025-12-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.74047619047619,84
+2025-12-01,Banco W S.A.,Hasta 1 SMLMV,88.9594800693241,577
+2025-12-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.34416455696201,790
+2025-12-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,393
+2025-12-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.0,259
+2025-12-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,177
+2025-12-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,21
+2025-12-01,Mibanco S.A.,Hasta 1 SMLMV,66.51944444444445,18
+2025-12-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,70.67115384615384,26
+2025-12-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,69.25,32
+2025-12-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.97952380952381,21
+2025-12-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,63.95,12
+2025-12-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,63.62466666666666,15
+2026-01-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,76.2,1
+2026-01-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,75.33390957446808,376
+2026-01-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,73.69582908163265,784
+2026-01-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,73.69094827586208,348
+2026-01-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,72.2748299319728,147
+2026-01-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,64.7601334738321,2847
+2026-01-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,64.75948246118459,3478
+2026-01-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,64.73227571115973,914
+2026-01-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.74892128279883,686
+2026-01-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,64.71358024691358,162
+2026-01-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,64.66619718309859,142
+2026-01-01,Banco W S.A.,Hasta 1 SMLMV,89.31158844765343,1108
+2026-01-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,75.0462129703763,1249
+2026-01-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,436
+2026-01-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,72.0,396
+2026-01-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,78
+2026-01-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,42
+2026-01-01,Mibanco S.A.,Hasta 1 SMLMV,67.12142857142857,28
+2026-01-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,68.93095238095239,42
+2026-01-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,68.165,40
+2026-01-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,64.762,25
+2026-01-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,67.30666666666666,15
+2026-01-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,63.50363636363636,22
+2026-02-01,Bancamía S.A.,Hasta 1 SMLMV,66.1,1
+2026-02-01,Bancamía S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,68.008,5
+2026-02-01,Bancamía S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,75.18967007963595,879
+2026-02-01,Bancamía S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,74.1629046563193,451
+2026-02-01,Bancamía S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,74.05557142857143,210
+2026-02-01,Bancamía S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,71.57900552486188,181
+2026-02-01,Banco Mundo Mujer S.A.,Hasta 1 SMLMV,65.6264617314931,2391
+2026-02-01,Banco Mundo Mujer S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,65.61562066574203,2884
+2026-02-01,Banco Mundo Mujer S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,65.60118620689656,725
+2026-02-01,Banco Mundo Mujer S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.61892547660312,577
+2026-02-01,Banco Mundo Mujer S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.59838709677419,124
+2026-02-01,Banco Mundo Mujer S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,65.54347826086956,115
+2026-02-01,Banco W S.A.,Hasta 1 SMLMV,87.9664705882353,544
+2026-02-01,Banco W S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,74.99346405228758,765
+2026-02-01,Banco W S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,72.0,302
+2026-02-01,Banco W S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,71.98611111111111,288
+2026-02-01,Banco W S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,70.0,47
+2026-02-01,Banco W S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,70.0,30
+2026-02-01,Mibanco S.A.,Hasta 1 SMLMV,67.43,31
+2026-02-01,Mibanco S.A.,Mayor a 1 SMLMV y menor o igual a 2 SMLMV,68.46941176470588,34
+2026-02-01,Mibanco S.A.,Mayor a 2 SMLMV y menor o igual a 3 SMLMV,62.16875,16
+2026-02-01,Mibanco S.A.,Mayor a 3 SMLMV y menor o igual a 4 SMLMV,65.78823529411765,17
+2026-02-01,Mibanco S.A.,Mayor a 4 SMLMV y menor o igual a 5 SMLMV,65.58181818181818,11
+2026-02-01,Mibanco S.A.,Mayor a 5 SMLMV y menor o igual a 6 SMLMV,69.60769230769232,13

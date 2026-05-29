@@ -1,0 +1,17 @@
+horizonte,fecha,tasa_pronostico,banco,modelo,granularidad,target_mode
+1,2026-03-01,75.10505896075156,Bancamía S.A.,LightGBM,panel_rango,delta
+2,2026-04-01,73.8799623974256,Bancamía S.A.,LightGBM,panel_rango,delta
+3,2026-05-01,73.0211010530239,Bancamía S.A.,LightGBM,panel_rango,delta
+4,2026-06-01,74.1857955409297,Bancamía S.A.,LightGBM,panel_rango,delta
+1,2026-03-01,65.25747438481521,Banco Mundo Mujer S.A.,LightGBM,panel_rango,nivel
+2,2026-04-01,65.01494116600058,Banco Mundo Mujer S.A.,LightGBM,panel_rango,nivel
+3,2026-05-01,65.04795281877675,Banco Mundo Mujer S.A.,LightGBM,panel_rango,nivel
+4,2026-06-01,65.01975119132938,Banco Mundo Mujer S.A.,LightGBM,panel_rango,nivel
+1,2026-03-01,78.88806582189302,Banco W S.A.,Ridge,panel_banco,nivel
+2,2026-04-01,79.82010505986898,Banco W S.A.,Ridge,panel_banco,nivel
+3,2026-05-01,79.97909868240694,Banco W S.A.,Ridge,panel_banco,nivel
+4,2026-06-01,80.3109480493744,Banco W S.A.,Ridge,panel_banco,nivel
+1,2026-03-01,67.22144227850075,Mibanco S.A.,LightGBM,panel_rango,nivel
+2,2026-04-01,66.76690833392112,Mibanco S.A.,LightGBM,panel_rango,nivel
+3,2026-05-01,67.10530589918939,Mibanco S.A.,LightGBM,panel_rango,nivel
+4,2026-06-01,66.44934274983065,Mibanco S.A.,LightGBM,panel_rango,nivel
