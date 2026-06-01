@@ -1,5 +1,5 @@
-import pandas as pd
 import streamlit as st
+import pandas as pd
 import matplotlib.pyplot as plt
 
 # ======================================================
@@ -40,32 +40,103 @@ df_metricas = pd.read_csv(
 )
 
 # ======================================================
+# AJUSTE FORECAST
+# ======================================================
+
+if "forecast_horizonte" in df_forecast.columns:
+
+    df_forecast.rename(
+        columns={
+            "forecast_horizonte": "forecast"
+        },
+        inplace=True
+    )
+
+# ======================================================
 # FECHAS
 # ======================================================
 
-df_hist["fecha"] = pd.to_datetime(df_hist["fecha"])
+df_hist["fecha"] = pd.to_datetime(
+    df_hist["fecha"]
+)
 
-df_forecast["fecha"] = pd.to_datetime(df_forecast["fecha"])
+df_forecast["fecha"] = pd.to_datetime(
+    df_forecast["fecha"]
+)
 
 # ======================================================
 # LIMPIAR HISTORICO
 # ======================================================
-# IMPORTANTE:
-# agrupamos por fecha para eliminar ruido del panel
-# granular por rangos
 
 hist_clean = (
     df_hist
-    .groupby(["banco", "fecha"])["tasa_promedio_ponderado"]
+    .groupby(
+        ["banco", "fecha"]
+    )["tasa_promedio_ponderado"]
     .mean()
     .reset_index()
 )
 
 # ======================================================
+# TABLA COMPARATIVA
+# ======================================================
+
+
+st.subheader("📊 Comparación de tasas proyectadas")
+
+tabla_comp = (
+    df_forecast
+    .pivot(
+        index="fecha",
+        columns="banco",
+        values="forecast"
+    )
+)
+
+tabla_comp.index = (
+    pd.to_datetime(tabla_comp.index)
+    .strftime("%Y-%m")
+)
+
+# Redondear definitivamente
+tabla_comp = tabla_comp.astype(float).round(2)
+
+# Banco con menor tasa promedio
+banco_mas_barato = (
+    tabla_comp.mean()
+    .idxmin()
+)
+
+# Resaltar menor tasa por fila
+def highlight_min(s):
+    minimo = s.min()
+    return [
+        "background-color: #DFF5E1; font-weight: bold"
+        if v == minimo
+        else ""
+        for v in s
+    ]
+
+st.dataframe(
+    tabla_comp.style
+    .format("{:.2f}")   # <- fuerza 2 decimales
+    .apply(highlight_min, axis=1),
+    use_container_width=True
+)
+
+st.success(
+    f"🏆 Entidad con menor tasa promedio proyectada: {banco_mas_barato}"
+    
+)
+
+
+# ======================================================
 # BANCOS
 # ======================================================
 
-bancos = sorted(hist_clean["banco"].unique())
+bancos = sorted(
+    hist_clean["banco"].unique()
+)
 
 banco = st.selectbox(
     "Seleccione banco",
@@ -77,24 +148,32 @@ banco = st.selectbox(
 # ======================================================
 
 hist = (
-    hist_clean[hist_clean["banco"] == banco]
+    hist_clean[
+        hist_clean["banco"] == banco
+    ]
     .sort_values("fecha")
 )
 
 forecast = (
-    df_forecast[df_forecast["banco"] == banco]
+    df_forecast[
+        df_forecast["banco"] == banco
+    ]
     .sort_values("fecha")
 )
 
 metricas = (
-    df_metricas[df_metricas["banco"] == banco]
+    df_metricas[
+        df_metricas["banco"] == banco
+    ]
 )
 
 # ======================================================
 # METRICAS KPI
 # ======================================================
 
-st.subheader("Métricas del modelo")
+st.subheader(
+    "Métricas del modelo"
+)
 
 if not metricas.empty:
 
@@ -109,20 +188,34 @@ if not metricas.empty:
 
     col2.metric(
         "MAE (pp)",
-        round(row["MAE_pp"], 3)
+        round(
+            row["MAE_pp"],
+            3
+        )
     )
 
     col3.metric(
         "MASE",
-        round(row["MASE"], 3)
+        round(
+            row["MASE"],
+            3
+        )
     )
 
-    mase_naive = row.get("MASE_naive_ref", None)
+    mase_naive = row.get(
+        "MASE_naive_ref",
+        None
+    )
 
     if pd.notnull(mase_naive):
 
         mejora = round(
-            100 * (1 - row["MASE"] / mase_naive),
+            100 *
+            (
+                1 -
+                row["MASE"] /
+                mase_naive
+            ),
             2
         )
 
@@ -135,13 +228,14 @@ if not metricas.empty:
 # GRAFICA
 # ======================================================
 
-st.subheader("Serie histórica y forecast")
+st.subheader(
+    "Serie histórica y forecast"
+)
 
 fig, ax = plt.subplots(
     figsize=(14, 6)
 )
 
-# HISTORICO
 ax.plot(
     hist["fecha"],
     hist["tasa_promedio_ponderado"],
@@ -150,7 +244,6 @@ ax.plot(
     label="Histórico"
 )
 
-# FORECAST
 ax.plot(
     forecast["fecha"],
     forecast["forecast"],
@@ -160,23 +253,25 @@ ax.plot(
     label="Forecast"
 )
 
-# TITULO
 ax.set_title(
     f"{banco}",
     fontsize=18
 )
 
-ax.set_xlabel("Fecha")
+ax.set_xlabel(
+    "Fecha"
+)
 
-ax.set_ylabel("Tasa (%)")
+ax.set_ylabel(
+    "Tasa (%)"
+)
 
-ax.grid(True, alpha=0.3)
+ax.grid(
+    True,
+    alpha=0.3
+)
 
 ax.legend()
-
-# ======================================================
-# STREAMLIT
-# ======================================================
 
 st.pyplot(fig)
 
@@ -184,7 +279,9 @@ st.pyplot(fig)
 # TABLA FORECAST
 # ======================================================
 
-st.subheader("Pronósticos futuros")
+st.subheader(
+    "Pronósticos futuros"
+)
 
 forecast_show = forecast.copy()
 
@@ -203,7 +300,6 @@ st.dataframe(
     forecast_show[
         [
             "fecha",
-            "horizonte",
             "tasa_pronosticada"
         ]
     ],
@@ -214,7 +310,9 @@ st.dataframe(
 # TABLA METRICAS
 # ======================================================
 
-st.subheader("Resumen técnico")
+st.subheader(
+    "Resumen técnico"
+)
 
 if not metricas.empty:
 
